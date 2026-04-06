@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <script defer src="dashboard.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 p-6">
+  <header class="flex justify-between items-center mb-6">
+    <h1 class="text-2xl font-bold">Dashboard</h1>
+    <button id="logoutBtn" class="bg-red-500 text-white px-3 py-1 rounded hover:bg-red-600">Logout</button>
+  </header>
+
+  <form id="addItemForm" class="flex flex-col gap-3 mb-6" enctype="multipart/form-data">
+    <input type="text" name="name" placeholder="Item Name" required class="p-2 border rounded">
+    <input type="text" name="description" placeholder="Description" class="p-2 border rounded">
+    <input type="text" name="location" placeholder="Location" class="p-2 border rounded">
+    <select name="status" class="p-2 border rounded">
+      <option value="lost">Lost</option>
+      <option value="found">Found</option>
+    </select>
+    <input type="file" name="image" accept="image/*" class="p-2 border rounded">
+    <button type="submit" class="bg-green-500 text-white px-3 py-1 rounded hover:bg-green-600">Add Item</button>
+  </form>
+
+  <div id="msg" class="mb-2 text-green-600 font-medium"></div>
+
+  <div class="mb-4 flex gap-2">
+    <input type="text" id="searchInput" placeholder="Search items..." class="p-2 border rounded">
+    <select id="filterStatus" class="p-2 border rounded">
+      <option value="">All</option>
+      <option value="lost">Lost</option>
+      <option value="found">Found</option>
+    </select>
+    <select id="sortOrder" class="p-2 border rounded">
+      <option value="newest">Newest</option>
+      <option value="oldest">Oldest</option>
+    </select>
+  </div>
+
+  <div id="itemsContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+  <div id="pagination" class="mt-4 flex gap-2"></div>
+</body>
+</html>

@@ -1,0 +1,17 @@
+body { font-family: system-ui,Segoe UI,Arial; margin: 20px; }
+input, textarea { display: block; margin: 6px 0; padding: 8px; width: 300px; }
+button { padding: 8px 12px; margin-top: 4px; cursor: pointer; }
+#items li { margin: 8px 0; }
+#msg { margin: 6px 0; color: green; }
+
+.status-lost { color: red; font-weight: bold; }
+.status-found { color: green; font-weight: bold; }
+
+button.edit-btn { background-color: #ffc107; color: #000; }
+button.edit-btn:hover { background-color: #e0a800; }
+
+button.delete-btn { background-color: #dc3545; color: #fff; }
+button.delete-btn:hover { background-color: #c82333; }
+
+button.status-btn { border-radius: 4px; padding: 4px 8px; cursor: pointer; }
+button.status-btn:hover { opacity: 0.8; }

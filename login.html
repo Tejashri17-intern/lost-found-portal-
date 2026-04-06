@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <script defer src="login.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 p-6 flex justify-center items-center h-screen">
+  <div class="bg-white p-6 rounded shadow w-full max-w-md">
+    <h1 class="text-2xl font-bold mb-4">Login</h1>
+    <form id="loginForm" class="flex flex-col gap-3">
+      <input type="email" name="email" placeholder="Email" required class="p-2 border rounded">
+      <input type="password" name="password" placeholder="Password" required class="p-2 border rounded">
+      <button type="submit" class="bg-green-500 text-white px-3 py-1 rounded hover:bg-green-600">Login</button>
+    </form>
+    <p id="msg" class="mt-2 text-red-500"></p>
+    <p class="mt-2 text-sm">Don't have an account? <a href="signup.html" class="text-blue-500">Signup</a></p>
+  </div>
+</body>
+</html>

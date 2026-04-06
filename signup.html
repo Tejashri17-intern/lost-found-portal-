@@ -1,0 +1,50 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Signup</title>
+  <script defer src="signup.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 p-6 flex justify-center items-center h-screen">
+  <div class="bg-white p-6 rounded shadow w-full max-w-md">
+    <h1 class="text-2xl font-bold mb-4">Signup</h1>
+    <form id="signupForm" class="flex flex-col gap-3">
+      <input type="text" name="name" placeholder="Name" required class="p-2 border rounded">
+      <input type="email" name="email" placeholder="Email" required class="p-2 border rounded">
+      <input type="password" name="password" placeholder="Password" required class="p-2 border rounded">
+      <button type="submit" class="bg-blue-500 text-white px-3 py-1 rounded hover:bg-blue-600">Signup</button>
+    </form>
+    <p id="msg" class="mt-2 text-red-500"></p>
+    <p class="mt-2 text-sm">Already have an account? <a href="login.html" class="text-blue-500">Login</a></p>
+  </div>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Signup</title>
+  <script defer src="js/auth.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 flex items-center justify-center h-screen">
+
+  <form id="signupForm" class="bg-white p-6 rounded shadow-md w-96 flex flex-col gap-3">
+    <h2 class="text-2xl font-bold text-center mb-4">Signup</h2>
+
+    <input type="text" name="name" placeholder="Full Name" required class="p-2 border rounded">
+    <input type="email" name="email" placeholder="Email" required class="p-2 border rounded">
+    <input type="password" name="password" placeholder="Password" required class="p-2 border rounded">
+
+    <button type="submit" class="bg-green-500 text-white px-3 py-1 rounded hover:bg-green-600">Signup</button>
+
+    <p class="text-sm text-gray-500 text-center mt-2">
+      Already have an account? <a href="index.html" class="text-blue-500">Login</a>
+    </p>
+
+    <div id="msg" class="text-red-500 text-center mt-2"></div>
+  </form>
+
+</body>
+</html>
